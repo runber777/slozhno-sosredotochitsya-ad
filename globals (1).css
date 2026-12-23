@@ -1,0 +1,12 @@
+:root.theme-dark {
+  --page-bg-color: #000028;
+  --page-bg-image: url(../images/cover-image-dark.png);
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --decor-text-color: #000028;
+  --section-title-color: #ff0070;
+  --menu-color: #ff0070;
+  --menu-hover-color: rgb(255 0 112 / 40%);
+  --rec-display: inline-flex;
+}
